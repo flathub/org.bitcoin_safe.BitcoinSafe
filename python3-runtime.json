@@ -15,8 +15,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/ec4ac50a630e54d990e3ae31726d6419bef649b7.tar.gz",
-            "sha256": "4fc52805718238ebeeafb95c6e143932ce74af40439d235402ee7ccfaca98d9a"
+            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/caadb67023f3c9ef96c98e3bad079923238ac02c.tar.gz",
+            "sha256": "19d71fe8000334f4b7e96a6f16557d8ce0fa3800304f93315f30f26b44607533"
         },
         {
             "type": "file",
@@ -62,6 +62,18 @@
         },
         {
             "type": "file",
+            "url": "https://files.pythonhosted.org/packages/4f/d3/a8b22fa575b297cd6e3e3b0155c7e25db170edf1c74783d6a31a2490b8d9/argon2_cffi-25.1.0-py3-none-any.whl",
+            "sha256": "fdc8b074db390fccb6eb4a3604ae7231f219aa669a2652e0f20e16ba513d5741",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/7a/82/a9226c27133c26c7892ebc7b174304f81774a78c5b1e97a96e3c15b2cba8/argon2_cffi_bindings-26.2.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+            "sha256": "2d475baecbcb506e40ab1cb05a84c9cc913a8950061a4045fd0ec0eb54aa7fa2",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
             "url": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl",
             "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
             "dest": "_vendor/runtime"
@@ -74,8 +86,32 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/69/29/10b97ea686e6fdce19c48c995c6b714826b22cdb884c73b91f627f992cf0/bdkpython-3.1.1-cp313-cp313-manylinux_2_28_x86_64.whl",
-            "sha256": "56aec79e8b4e0039bfbc5f36bcc2d4ccce9633bb614700d31d4432e730940022",
+            "url": "https://files.pythonhosted.org/packages/38/c5/6816f2be1ab05035004e7a30ace60ba693d795a6ed991636cf3cafe93b39/base58_bech32-2026.11.15-py3-none-any.whl",
+            "sha256": "4a1d81ae10653b089f93050c53943f6bd68a5bfd16cac2591ef61b730082436d",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/f4/be/6e11750b2c6663d42b8c3c2a3a6d9e0fe8fd6268d677566a9a178c543523/bdkpython-3.2.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+            "sha256": "c560a7a147868a4de03d6aba37ab2c1bafa13af0618cfbda5a36fef4899bc4b9",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/5e/32/7f48b49c83f8fbb5d854278a6f026c981af831d6949c2fffce7bb2a55b36/bip32_descriptors-2026.11.17-py3-none-any.whl",
+            "sha256": "d144c0755ba0609f6cbe7a0d17ecaa0072631db5b6e3d2c2ba16722e569f7d36",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/7c/b9/268b0e89729b197c998977f442ce9a7d53defb0f8bdfc9f976b290b03c8c/bip39_slip39-2026.11.13-py3-none-any.whl",
+            "sha256": "dbeeb118430d4e03086cff18685609009e99180118a5b0a4c08c06a1d3a87661",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/87/92/d0b5db85e090f8cf982b044a9cb0596c6bb7ea64b5b51a2e0188bfc9ff9b/bitcoin_core_rpc-2026.11.15-py3-none-any.whl",
+            "sha256": "9c34f1ab77c56b71837463ca5959ec8805bd66e8cef7d75cdfd97c5a0abdb5d3",
             "dest": "_vendor/runtime"
         },
         {
@@ -86,14 +122,26 @@
         },
         {
             "type": "file",
+            "url": "https://files.pythonhosted.org/packages/73/da/56f8740a500606a99c54087e10378c9a465a135c5c43293b29b6a5510e32/btclib-2026.11.14-py3-none-any.whl",
+            "sha256": "989cb76118931c2164e2c8e703d990af1de4ceabdc128359f24f39d9b8e72ad9",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/90/45/f458fa2c388e79dd9d8b9b0c99f1d31b568f27388f2fdba7bb66bbc0c6ed/cachetools-6.2.6-py3-none-any.whl",
+            "sha256": "8c9717235b3c651603fff0076db52d6acbfd1b338b8ed50256092f7ce9c85bda",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
             "url": "https://files.pythonhosted.org/packages/42/ff/b83492b096fbef26e9cb62c1a4bf2d3cef579ea7b33138c6c37c4ae66f67/cbor2-5.9.0-py3-none-any.whl",
             "sha256": "27695cbd70c90b8de5c4a284642c2836449b14e2c2e07e3ffe0744cb7669a01b",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/32/d1/a3652fe2c19134d0d15922177821d863cbd7e842d53a21bbe7e8e3a1b5ac/certifi-2026.10.23-py3-none-any.whl",
-            "sha256": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1",
+            "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+            "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
             "dest": "_vendor/runtime"
         },
         {
@@ -104,8 +152,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/fc/ad/d07d7862a62ffa6d79d68074d14823243dd235a77c45262acbf6adeb28bf/charset_normalizer-3.5.2-py3-none-any.whl",
-            "sha256": "b6b751274acb69d77b3323d6b7dbaa3c7fdfc1eb829b7eb61d262f32e1af9685",
+            "url": "https://files.pythonhosted.org/packages/d2/0d/07ab8eb9b7015274353eac2add4067bde1ab1b51912bbae505392905eedd/charset_normalizer-3.5.3-py3-none-any.whl",
+            "sha256": "96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
             "dest": "_vendor/runtime"
         },
         {
@@ -140,14 +188,14 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/51/79/119091c98e2bf49e24ed9f3ae69f816d715d2904aefa6a2baa039a2ba0b0/ecdsa-0.19.2-py2.py3-none-any.whl",
-            "sha256": "840f5dc5e375c68f36c1a7a5b9caad28f95daa65185c9253c0c08dd952bb7399",
+            "url": "https://files.pythonhosted.org/packages/b4/cb/7789d3b27cdd9b92ec353913916635b7689bfa4f911e5bf08ebbe6314798/ecc-2026.11.14-py3-none-any.whl",
+            "sha256": "ccb8c26fb37db82b36456d726cf26d07f507fa74db613d978cdd4aa21f1f21a4",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/83/88/b054b00ade6d2a41749e15976cdcec4b7ec4656ac1cb917ce3de395528d1/embit-0.8.0.tar.gz",
-            "sha256": "8bf4b10073c67400370ce523fb16f035fe759f6fdd987c579bdcc268d75ed770",
+            "url": "https://files.pythonhosted.org/packages/51/79/119091c98e2bf49e24ed9f3ae69f816d715d2904aefa6a2baa039a2ba0b0/ecdsa-0.19.2-py2.py3-none-any.whl",
+            "sha256": "840f5dc5e375c68f36c1a7a5b9caad28f95daa65185c9253c0c08dd952bb7399",
             "dest": "_vendor/runtime"
         },
         {
@@ -242,6 +290,12 @@
         },
         {
             "type": "file",
+            "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+            "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
             "url": "https://files.pythonhosted.org/packages/9d/e1/76e4694201d67b93a6f1644b2588b4a3d965419fe189416e3496cf415db5/noiseprotocol-0.3.1-py3-none-any.whl",
             "sha256": "2e1a603a38439636cf0ffd8b3e8b12cee27d368a28b41be7dbe568b2abb23111",
             "dest": "_vendor/runtime"
@@ -266,8 +320,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
-            "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+            "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+            "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
             "dest": "_vendor/runtime"
         },
         {
@@ -278,8 +332,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/7c/ae/ecbbbfd0e4343a6a521d49b3c8656fb4643dee2a4f6eaf941cf3280391a8/platformdirs-4.14.5-py3-none-any.whl",
-            "sha256": "8e778c6fa421516f4d3369449f8df3b0e1b72c0e0005fe88e3ec772d0a14e750",
+            "url": "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl",
+            "sha256": "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea",
             "dest": "_vendor/runtime"
         },
         {
@@ -314,26 +368,32 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/0f/ea/347345577742b4521ba5c43ddd8ee353225802e89fe5fa7b1fb6caba2379/pycryptodome-4.4.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-            "sha256": "32c1a3d98c93d92c2f2a45d6cc9c79fb8d7552aca1bd9a764209a3309bf6a7b1",
+            "url": "https://files.pythonhosted.org/packages/b3/45/3ca27648e8f563a9668406376b5757972ef8cb3b4add51a5f07e54a697cc/pycryptodome-4.6.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "b82b105408dc80872fb5dd2003867e2e3e641d5a014bc655ba27d28fc5adef1b",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/72/b8/b864503789ef5c58597d2a7b4adbee62c26440ab1e682581fc6838df8947/pydantic-2.14.3-py3-none-any.whl",
-            "sha256": "3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8",
+            "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+            "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/2b/c0/1c8f2c8f1b03d3fe2fdd7962df8f5a744fe48c90b4c49615e4eb77d04141/pydantic_core-2.50.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-            "sha256": "fb2bb5b557080da398b866408117d98fe9731a12334afd0cdff221b458cdc5dc",
+            "url": "https://files.pythonhosted.org/packages/13/c2/62015187d0e986dafc530ea4df390fce3d3379c744959148806668d40ab9/pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
             "url": "https://files.pythonhosted.org/packages/85/b5/aa23aa2e70bcba42c989c02e7228273c30f3b44b9b264abb93eaeff43ad7/pygame-2.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
             "sha256": "ef07c0103d79492c21fced9ad68c11c32efa6801ca1920ebfd0f15fb46c78b1c",
+            "dest": "_vendor/runtime"
+        },
+        {
+            "type": "file",
+            "url": "https://files.pythonhosted.org/packages/3f/4b/77e8ad4ac42c9d93600f40541a50e9feb3a61d2bbee2d76f659346072051/pypdf-6.21.4-py3-none-any.whl",
+            "sha256": "33e4fb41ca352810eb4e9838aa0d82d6888a5f8bf682f43e99cce5faa666255c",
             "dest": "_vendor/runtime"
         },
         {
@@ -380,14 +440,14 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/74/27/e5b8f34d02d9995b80abcef563ea1f8b56d20134d8f4e5e81733b1feceb2/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
-            "sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+            "url": "https://files.pythonhosted.org/packages/70/f2/f280d52f22f6d9853517d02495c02fbf4c80214fae8ca498efa8605013da/pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+            "sha256": "50588147ab2c6a59b5f990a4905db80899a6c2bd197e046a6201f1e67587e794",
             "dest": "_vendor/runtime"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/4a/3c/bf68d44f160b44685fc714f746a954c71d0091b3dc4fd3c8670154b44841/reportlab-5.1.0-py3-none-any.whl",
-            "sha256": "59fdbaec5efe437095ad1d7292ec9a271c8ca2d3ec75e889c6e61400929b90df",
+            "url": "https://files.pythonhosted.org/packages/27/bb/603afbaa72589bd9519bef5d631c099407a6853465814e6a22b77a7b12d3/reportlab-5.1.2-py3-none-any.whl",
+            "sha256": "8ec602de18aff4db94f3b5846f877e66edbcb42969c4100b2ae5dd69a7f3e84e",
             "dest": "_vendor/runtime"
         },
         {
@@ -410,8 +470,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/57/1d/793b054cbd0a2e0b4694dacc22bad066d6635ce85dd6cdd1f98d95169e9b/semver-3.1.1-py3-none-any.whl",
-            "sha256": "c00cf7dac88a352bc6a4a997d6ac0bf95ba835c589bc0c54f7b76f9e2a45123a",
+            "url": "https://files.pythonhosted.org/packages/04/6b/3d136df12e661b573a66aa322b85361c13ddd6e37351dea4676612bb2a4e/semver-3.2.0-py3-none-any.whl",
+            "sha256": "7a90434311f2d9914b1902490439d2c37b9477cd27958ff5f67021afa3e5db0b",
             "dest": "_vendor/runtime"
         },
         {
