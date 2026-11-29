@@ -15,9 +15,16 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe-lib/archive/24c9a182ab96c79a976892564cdfd5c163d432f2.tar.gz",
-            "dest-filename": "bitcoin_safe_lib-24c9a182ab96c79a976892564cdfd5c163d432f2.tar.gz",
-            "sha256": "c1d2accf91c539166815643343670a01f63f643e9c9b3f08e4d81e53a69b5ada",
+            "url": "https://github.com/andreasgriffin/bitcoin-safe-lib/archive/5cda0427ded13aeb105b9bb02ab44b65ec73607c.tar.gz",
+            "dest-filename": "bitcoin_safe_lib-5cda0427ded13aeb105b9bb02ab44b65ec73607c.tar.gz",
+            "sha256": "5dffda0ff970b1d79036f562d2a21b04ac337cd38b2a80b8e76c06b8f627e515",
+            "dest": "_vendor/git-packages"
+        },
+        {
+            "type": "file",
+            "url": "https://github.com/btclib-org/btclib-wallet/archive/ca35b2a1c4744f1ff20a508b4689ca4fafb89f6f.tar.gz",
+            "dest-filename": "btclib_wallet-ca35b2a1c4744f1ff20a508b4689ca4fafb89f6f.tar.gz",
+            "sha256": "9a4bcbb00707ba2180e761927074b88a8a8109f8b4f194635fe341ae68a6adac",
             "dest": "_vendor/git-packages"
         },
         {
@@ -43,9 +50,9 @@
         },
         {
             "type": "file",
-            "url": "https://github.com/andreasgriffin/bitcoin-usb/archive/de8ba944b680876109beb97a25d7cae81ea2afc4.tar.gz",
-            "dest-filename": "bitcoin_usb-de8ba944b680876109beb97a25d7cae81ea2afc4.tar.gz",
-            "sha256": "da59c20851f8d4931f819f272dabccddb7c40a976bf98d4d52bb3a1a53662989",
+            "url": "https://github.com/andreasgriffin/bitcoin-usb/archive/5a3cf071ff7412b82a431eba71b5418e7ab6796a.tar.gz",
+            "dest-filename": "bitcoin_usb-5a3cf071ff7412b82a431eba71b5418e7ab6796a.tar.gz",
+            "sha256": "0354dfbcc07023d1da1e7926f7f0c6eaebb77076ecf869084c631b6d42120deb",
             "dest": "_vendor/git-packages"
         },
         {
@@ -57,9 +64,9 @@
         },
         {
             "type": "file",
-            "url": "https://github.com/andreasgriffin/bitcoin-qr-tools/archive/e361bb967ad9da184a05c3c33e7b4c9fca277486.tar.gz",
-            "dest-filename": "bitcoin_qr_tools-e361bb967ad9da184a05c3c33e7b4c9fca277486.tar.gz",
-            "sha256": "d32745ea70b2cabac1356d2eb4060bd1b8cf31fbdb7c3584acf0f3d4f41060e5",
+            "url": "https://github.com/andreasgriffin/bitcoin-qr-tools/archive/ca4e6485d1f2dafef0a843a56ed355cc96e869e1.tar.gz",
+            "dest-filename": "bitcoin_qr_tools-ca4e6485d1f2dafef0a843a56ed355cc96e869e1.tar.gz",
+            "sha256": "23040b18dff45e0ce7fe2d2c5d5c37c108a837aa557f74f0d3f39d0d58426e66",
             "dest": "_vendor/git-packages"
         },
         {
