@@ -15,8 +15,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/caadb67023f3c9ef96c98e3bad079923238ac02c.tar.gz",
-            "sha256": "19d71fe8000334f4b7e96a6f16557d8ce0fa3800304f93315f30f26b44607533"
+            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/63d1ff6a67355b736ae1280c9f352dc65ecb4051.tar.gz",
+            "sha256": "aee8af0537e8086faf960110da09f445c5cb431acb36a5a7198ec99ce4ae34bd"
         },
         {
             "type": "file",
