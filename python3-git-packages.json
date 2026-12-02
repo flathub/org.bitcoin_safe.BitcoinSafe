@@ -15,9 +15,9 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe-lib/archive/5cda0427ded13aeb105b9bb02ab44b65ec73607c.tar.gz",
-            "dest-filename": "bitcoin_safe_lib-5cda0427ded13aeb105b9bb02ab44b65ec73607c.tar.gz",
-            "sha256": "5dffda0ff970b1d79036f562d2a21b04ac337cd38b2a80b8e76c06b8f627e515",
+            "url": "https://github.com/andreasgriffin/bitcoin-safe-lib/archive/ab0c75c78d59e845c3843d32638abcd1d18c6fd0.tar.gz",
+            "dest-filename": "bitcoin_safe_lib-ab0c75c78d59e845c3843d32638abcd1d18c6fd0.tar.gz",
+            "sha256": "02dd4af84f2ca5c9ce5485f7c48add9d603bdb776973373dfdb7bd955cb4910e",
             "dest": "_vendor/git-packages"
         },
         {
@@ -50,9 +50,9 @@
         },
         {
             "type": "file",
-            "url": "https://github.com/andreasgriffin/bitcoin-usb/archive/5a3cf071ff7412b82a431eba71b5418e7ab6796a.tar.gz",
-            "dest-filename": "bitcoin_usb-5a3cf071ff7412b82a431eba71b5418e7ab6796a.tar.gz",
-            "sha256": "0354dfbcc07023d1da1e7926f7f0c6eaebb77076ecf869084c631b6d42120deb",
+            "url": "https://github.com/andreasgriffin/bitcoin-usb/archive/9196d50ff9948ffac88d70a69d69abc5e7019716.tar.gz",
+            "dest-filename": "bitcoin_usb-9196d50ff9948ffac88d70a69d69abc5e7019716.tar.gz",
+            "sha256": "62695eb87988050de48ff0b70f6bc375dde055a4a60136a6c090e5a625dfcd4c",
             "dest": "_vendor/git-packages"
         },
         {

@@ -9,8 +9,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/63d1ff6a67355b736ae1280c9f352dc65ecb4051.tar.gz",
-            "sha256": "aee8af0537e8086faf960110da09f445c5cb431acb36a5a7198ec99ce4ae34bd"
+            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/502e7bb5bf5874b21b766b06bbad01a10f42d5df.tar.gz",
+            "sha256": "a1d28c187024b02f61cd534f08d7307e4792cf345790450e7672634712a6c5a3"
         },
         {
             "type": "file",
@@ -86,8 +86,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/70/42/4bf9dc905df33bb4515895ff87f777d8df25a3617c0bf8f5d4716813d9ea/rapidfuzz-3.14.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
-            "sha256": "6bb896f89a387219c671ebc33c4a636b222010cc3c5c83884a7fc8707bf0bbf9",
+            "url": "https://files.pythonhosted.org/packages/b5/0f/b140f44d5dda6bd15944ce0de53902259d7599f651dd43a53b6303984ead/rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+            "sha256": "9f23fb5bdaabb26ce2bac59b116a62afce2e1e7c699ebdb77e83d20d49cbd99f",
             "dest": "_vendor/build-backends"
         },
         {
@@ -170,8 +170,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/21/69/64cef1f702bf6657e0cc186ed1a2891d50d29fb41586b254e1c07adea261/cryptography-50.0.2-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-            "sha256": "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2",
+            "url": "https://files.pythonhosted.org/packages/99/e4/ba5202399aa2235159d532dc519186d11cca5e5a4b6c2968414c7f48b3ed/cryptography-51.0.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4",
             "dest": "_vendor/build-backends"
         },
         {
@@ -218,20 +218,20 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/2a/e8/009c347feac27f8960605aa98d55ed263b5870dd4fd80b82fd1d00d5716c/httpcore2-2.16.2-py3-none-any.whl",
-            "sha256": "16051ae2a42f776007543f32de9349a317b23d2cbb4e1456b4bac0e88b87419a",
+            "url": "https://files.pythonhosted.org/packages/ec/0b/617a09b1d9c80717d1ab0c48184504504fa39ec784ee070b0f4aa2107f0a/httpcore2-2.17.0-py3-none-any.whl",
+            "sha256": "72e3674317e5d6bdfc4ca5ea52e4b05302b0b185f95eecfb7dd9399230c51a6f",
             "dest": "_vendor/build-backends"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/77/de/8c4306a3d6aa2495111986addf33a9e561eff4c47552e4c4b9251160d0ad/httpx2-2.16.2-py3-none-any.whl",
-            "sha256": "f05c13aade4c45dbf1c9060647a1058f0acad62398fad96e741269edb33d46f5",
+            "url": "https://files.pythonhosted.org/packages/a6/3c/6112b7c372a84a332db85f208ba31fccf9287d6ca67d6107c454e00ba4f3/httpx2-2.17.0-py3-none-any.whl",
+            "sha256": "4345a932391496a082b65929f72260dbc9ce5cd2d21bcb28d00f0569935a6eb1",
             "dest": "_vendor/build-backends"
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/0c/d3/4485ef22d70e0487dce926a114f3bc934d9f6317051ccf64692db4dd678a/pbs_installer-2026.11.24-py3-none-any.whl",
-            "sha256": "062600b6a8b19aa4d078c5c6bfe860f84ac94c7a0e2447561bc1330ff849cfaa",
+            "url": "https://files.pythonhosted.org/packages/d8/39/f663d34cba7eb21624636df8a03d479f7159d175b1128f8ea621abfaf48a/pbs_installer-2026.12.1-py3-none-any.whl",
+            "sha256": "952c3fea2c76558fca3062ad3e54f45a8412d4e744ab841ec292b0779bed9a59",
             "dest": "_vendor/build-backends"
         },
         {
@@ -278,8 +278,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/b6/ee/a9cf8b9a9d40654145b9ff928bbe4400bb98f5719f21d36d14c3e3f80461/python_discovery-1.9.8-py3-none-any.whl",
-            "sha256": "4e0c3349272923b6f58db8c5dad111b09dec9d3e2c97f9b79023f8b2e9acf7ab",
+            "url": "https://files.pythonhosted.org/packages/1c/63/22938d0afd3aff802a052c9d56fd118d305b752ef17f52e49e5d89f493d5/python_discovery-1.9.9-py3-none-any.whl",
+            "sha256": "a69460fe821973cbe7586c6ddb6ccf2261debf2c05691b82c5c31a847615c309",
             "dest": "_vendor/build-backends"
         },
         {
@@ -308,8 +308,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/66/8c/11a5de9b9be1eca3b99004bfb89a5584816ffa596d399bf6fa0dc3ac6cd5/uv_build-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-            "sha256": "cb1d63c6b2320ff01f25132f2d8f853c477a16253fee376518ef930873d94986",
+            "url": "https://files.pythonhosted.org/packages/60/de/f39356979a36ebfe35bdd8c2b05a09adb0460d93d48b7dcfb1f9817e64b9/uv_build-0.13.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "3091fcbe336df17f71082168a156cba30b8ee325882196216ab82624e5230ccc",
             "dest": "_vendor/build-backends"
         }
     ]

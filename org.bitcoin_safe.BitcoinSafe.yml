@@ -79,5 +79,5 @@ modules:
   - make -f tools/build_linux/flathub_flatpak/Makefile flatpak-app
   sources:
   - type: archive
-    url: https://github.com/andreasgriffin/bitcoin-safe/archive/63d1ff6a67355b736ae1280c9f352dc65ecb4051.tar.gz
-    sha256: aee8af0537e8086faf960110da09f445c5cb431acb36a5a7198ec99ce4ae34bd
+    url: https://github.com/andreasgriffin/bitcoin-safe/archive/502e7bb5bf5874b21b766b06bbad01a10f42d5df.tar.gz
+    sha256: a1d28c187024b02f61cd534f08d7307e4792cf345790450e7672634712a6c5a3
