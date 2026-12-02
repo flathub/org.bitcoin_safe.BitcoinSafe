@@ -15,8 +15,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/63d1ff6a67355b736ae1280c9f352dc65ecb4051.tar.gz",
-            "sha256": "aee8af0537e8086faf960110da09f445c5cb431acb36a5a7198ec99ce4ae34bd"
+            "url": "https://github.com/andreasgriffin/bitcoin-safe/archive/502e7bb5bf5874b21b766b06bbad01a10f42d5df.tar.gz",
+            "sha256": "a1d28c187024b02f61cd534f08d7307e4792cf345790450e7672634712a6c5a3"
         },
         {
             "type": "file",
@@ -176,8 +176,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/21/69/64cef1f702bf6657e0cc186ed1a2891d50d29fb41586b254e1c07adea261/cryptography-50.0.2-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-            "sha256": "630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2",
+            "url": "https://files.pythonhosted.org/packages/99/e4/ba5202399aa2235159d532dc519186d11cca5e5a4b6c2968414c7f48b3ed/cryptography-51.0.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4",
             "dest": "_vendor/runtime"
         },
         {
@@ -368,8 +368,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/b3/45/3ca27648e8f563a9668406376b5757972ef8cb3b4add51a5f07e54a697cc/pycryptodome-4.6.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-            "sha256": "b82b105408dc80872fb5dd2003867e2e3e641d5a014bc655ba27d28fc5adef1b",
+            "url": "https://files.pythonhosted.org/packages/7f/7d/a74530a42baf534d774141062292abc6781c1ab93dc5bcabb0c8c977ab9a/pycryptodome-4.7.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+            "sha256": "54148a0ff83d0996fcff857f7889c8b33f7d702d96eab10ec2bc503875297f4b",
             "dest": "_vendor/runtime"
         },
         {
@@ -446,8 +446,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/27/bb/603afbaa72589bd9519bef5d631c099407a6853465814e6a22b77a7b12d3/reportlab-5.1.2-py3-none-any.whl",
-            "sha256": "8ec602de18aff4db94f3b5846f877e66edbcb42969c4100b2ae5dd69a7f3e84e",
+            "url": "https://files.pythonhosted.org/packages/a7/83/2aad21e8b33e2a3e04e20cf2b3d59bbd5951fce9e35a7818618f0b0a65ae/reportlab-5.1.3-py3-none-any.whl",
+            "sha256": "1e2f6879aa1c62c329620f2658204a2bf48dd4203d03d2b221b43aa466deb372",
             "dest": "_vendor/runtime"
         },
         {
